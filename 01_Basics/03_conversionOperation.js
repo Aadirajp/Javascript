@@ -72,9 +72,17 @@ console.log(gameCounter);
 // console.log(typeof valueInNumber);  //number
 // console.log(valueInNumber); //NaN
 
-console.log(2+2)
-console.log(2-2)
-console.log(2*2)
-console.log(2/2)
-console.log(2**2)
-console.log(2%2)
+// console.log(2+2)
+// console.log(2-2)
+// console.log(2*2)
+// console.log(2/2)
+// console.log(2**2)
+// console.log(2%2)
+
+// console.log("1"+ 2). //12
+// console.log("1"+ 2 + 2).  //122
+// console.log(2 + 2 + "1" + 2) //412
+
+// console.log(3+4*5%3) //dont write in such way use ()
+
+console.log(Number(true))
