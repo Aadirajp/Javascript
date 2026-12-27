@@ -1,4 +1,4 @@
-let score = "hitesh"
+/*let score = "hitesh"
 
 //console.log(typeof score);
 //console.log(typeof(score));
@@ -65,4 +65,16 @@ let gameCounter = 100
 console.log(gameCounter);
 
 // link to study
-// https://tc39.es/ecma262/multipage/abstract-operations.html#sec-type-conversion
+// https://tc39.es/ecma262/multipage/abstract-operations.html#sec-type-conversion*/
+
+// let score = "32ABC"
+// let valueInNumber = Number(score)
+// console.log(typeof valueInNumber);  //number
+// console.log(valueInNumber); //NaN
+
+console.log(2+2)
+console.log(2-2)
+console.log(2*2)
+console.log(2/2)
+console.log(2**2)
+console.log(2%2)
